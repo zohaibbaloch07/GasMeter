@@ -31,12 +31,21 @@
             android:scaleType="centerCrop"
             android:contentDescription="Meter Photo Preview" />
 
+        <TextView
+            android:id="@+id/txtPhotoDetail"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:padding="12dp"
+            android:text="Photo select karein aur meter reading enter karein. Detail aur bill yahan automatic show hoga."
+            android:textSize="14sp" />
+
         <EditText
             android:id="@+id/edtCurrentReading"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="12dp"
-            android:hint="2. Current Meter Reading"
+            android:hint="2. Current Reading (e.g. 257.276)"
             android:inputType="numberDecimal" />
 
         <EditText
@@ -44,7 +53,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="10dp"
-            android:hint="3. Previous Reading"
+            android:hint="3. Previous Reading (e.g. 257)"
             android:inputType="numberDecimal" />
 
         <EditText
@@ -80,4 +89,3 @@
 
     </LinearLayout>
 </ScrollView>
-
