@@ -22,4 +22,3 @@ public class BillCalculator {
         return new Result(used, projectedUnits, bill);
     }
 }
-
